@@ -30,62 +30,62 @@
 
 <body class="flex flex-col g-5 p-4">
   <div class="grid grid-cols-3 grid-rows-1 g-4 flexweight-1">
-    <aside class="gridline-col-1-2 flex flex-col items-cross-center cells-main-center p-4 b-2 b-double r-3 sh-1">
+    <aside class="gridline-col-1-2 flex flex-col items-cross-center cells-main-center p-4 b-2 b-double r-3 sh-3 bg-neutral-1 b-sky-5">
       <img src="assets/media/images/bg.jpg" alt="">
-      <div class="icon-logo font-reading font-3 font-light font-italic text-center">The Odin Project</div>
+      <div class="icon-logo font-reading font-3 font-light font-italic text-center font-neutral-9">The Odin Project</div>
     </aside>
 
-    <main class="gridline-col-2-4 flex flex-col items-cross-center g-4 p-4 b-1 r-3 sh-1">
-      <h1 class="title font-4 font-bold text-center">Get Started</h1>
+    <main class="gridline-col-2-4 flex flex-col items-cross-center g-4 p-4 b-1 r-3 sh-3 bg-neutral-2 b-neutral-3">
+      <h1 class="title font-4 font-bold text-center font-neutral-7">Get Started</h1>
       <form id="sign-up" action="/" method="post" class="flex flex-col g-4 size-x-10">
-        <fieldset id="names" class="flex flex-col g-2 p-3 b-1 b-dotted r-3 sh-1">
-          <legend class="field p-x-1 font-1 font-bold text-case-upper">NAME</legend>
+        <fieldset id="names" class="flex flex-col g-2 p-3 b-1 b-dotted r-3 sh-1 bg-white b-sky-3">
+          <legend class="field p-x-1 font-1 font-bold text-case-upper font-sky-8">NAME</legend>
           <div class="grid grid-cols-2 g-2">
-            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2">
+            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2 font-neutral-8">
               <label class="icon-user" for="fname">First Name</label>
               <input type="text" id="fname" name="fname" autocomplete="given-name" class="p-2 r-2" required>
             </div>
-            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2">
+            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2 font-neutral-8">
               <label class="icon-users" for="lname">Last Name</label>
               <input type="text" id="lname" name="lname" autocomplete="family-name" class="p-2 r-2" required>
             </div>
           </div>
         </fieldset>
-        <fieldset id="contacts" class="flex flex-col g-2 p-3 b-1 b-dotted r-3 sh-1">
-          <legend class="field p-x-1 font-1 font-bold text-case-upper">CONTACT</legend>
+        <fieldset id="contacts" class="flex flex-col g-2 p-3 b-1 b-dotted r-3 sh-1 bg-white b-sky-3">
+          <legend class="field p-x-1 font-1 font-bold text-case-upper font-sky-8">CONTACT</legend>
           <div class="grid grid-cols-2 g-2">
-            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2">
+            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2 font-neutral-8">
               <label class="icon-mail" for="email">Email Address</label>
               <input type="email" id="email" name="email" autocomplete="email" class="p-2 r-2" required>
             </div>
-            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2">
+            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2 font-neutral-8">
               <label class="icon-phone" for="phone">Phone Number</label>
               <input type="tel" id="phone" name="phone" autocomplete="tel" class="p-2 r-2" required>
             </div>
           </div>
         </fieldset>
-        <fieldset id="passwords" class="flex flex-col g-2 p-3 b-1 b-dotted r-3 sh-1">
-          <legend class="field p-x-1 font-1 font-bold text-case-upper">PASSWORD</legend>
+        <fieldset id="passwords" class="flex flex-col g-2 p-3 b-1 b-dotted r-3 sh-1 bg-white b-sky-3">
+          <legend class="field p-x-1 font-1 font-bold text-case-upper font-sky-8">PASSWORD</legend>
           <div class="grid grid-cols-2 g-2">
-            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2">
+            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2 font-neutral-8">
               <label class="icon-lock-open" for="pwd">Password</label>
               <input type="password" id="pwd" name="pwd" minlength="8" autocomplete="new-password" class="p-2 r-2" required>
             </div>
-            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2">
+            <div class="set flex flex-col g-1 p-x-2 p-y-1 font-2 font-neutral-8">
               <label class="icon-lock-close" for="confirm-pwd">Confirm Password</label>
               <input type="password" id="confirm-pwd" name="confirm-pwd" minlength="8" autocomplete="new-password" class="p-2 r-2" required>
             </div>
           </div>
         </fieldset>
         <div class="actions flex flex-row flex-multi-line cells-main-center g-3">
-          <button type="submit" id="submit-btn" class="icon-submit p-x-4 p-y-2 b-2 r-4 sh-2 font-2 font-bold">Create Account</button>
+          <button type="submit" id="submit-btn" class="icon-submit p-x-4 p-y-2 b-2 r-4 sh-2 font-2 font-bold font-sky-8 b-sky-4">Create Account</button>
           <button type="reset" id="reset-btn" class="icon-reset p-x-4 p-y-2 b-2 r-4 sh-2 font-2 font-bold">Clear Inform</button>
         </div>
       </form>
     </main>
   </div>
 
-  <footer class="flex cells-main-center font-1 font-italic">
+  <footer class="flex cells-main-center font-1 font-italic font-neutral-6">
     <p>&copy; <time datetime="2026">2026</time> Singularwind</p>
   </footer>
 </body>
